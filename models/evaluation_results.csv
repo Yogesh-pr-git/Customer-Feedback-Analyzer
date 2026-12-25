@@ -1,0 +1,4 @@
+,Accuracy,Macro_F1,Weighted_F1
+Sentiment,1.0,1.0,1.0
+Complaint Type,1.0,1.0,1.0
+Priority,0.5754060324825986,0.5677121435704809,0.6053845694947103

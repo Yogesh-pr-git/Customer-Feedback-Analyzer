@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Feedback Analyzer</title>
+
+    <link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <div class="main-container">
+        <header>
+
+            <div class="logo">AI</div>
+            <h1>Customer Feedback Analyzer</h1>
+
+            <p>
+                Analyze Customer feedback using Artificial Intelligence
+            </p>
+
+        </header>
+
+        <section class="input-section">
+            <h2>Analyze Your Feedback</h2>
+
+            <p>
+                Enter your Custumer feedback below
+            </p>
+
+            <textarea 
+                id="feedback"
+                placeholder="Example: The product quality is very poor and delivery was delayed...">
+            </textarea>
+
+            <button id="analyzeBtn" onclick="analyzeFeedback()">
+                Analyze Feedback
+            </button>
+
+            <p id="message"></p>
+
+        </section>
+
+        <section class="results-section" id="results">
+            <h2>Analysis Results</h2>
+            
+            <div class="result-grid">
+                <div class="result-card">
+                    <h3>Sentiment</h3>
+                    <p id="sentiment">--</p>
+
+                    <small id="sentimentConfidence"></small>
+
+                </div>
+
+                <div class="result-card">
+                    <h3>Complaint Type</h3>
+                    <p id="complaint">--</p>
+
+                    <small id="complaintConfidence"></small>
+
+                </div>
+
+                <div class="result-card">
+                    <h3>Priority</h3>
+                    <p id="priority">--</p>
+                    <small id="priorityConfidence"></small>
+
+                </div>
+            </div>
+        </section>
+
+        <footer>
+
+            <p>
+                Powered by NLP and Artificial Neural Network
+            </p>
+
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script> 
+
+</body>
+</html>
